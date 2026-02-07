@@ -1,0 +1,1 @@
+![Architecture diagram for Fishing Journal](./Fishing_Journal_Architecture.png)
